@@ -12,7 +12,7 @@
 | Question | Answer |
 | --- | --- |
 | What is the goal of the Digital Twin? | _Your answer here._ |
-| What questions can it answer? | _Your answer here._ |
+| What questions can it answer? | _What if scenerios._ |
 | What is positive? | _Your answer here._ |
 | What would you have done differently? | _Your answer here._ |
 | Who are the target audience and stakeholders? | _Your answer here._ |
