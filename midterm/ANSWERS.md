@@ -139,10 +139,9 @@ Explain which data you need, whether it is available, and whether it is open sou
 | _Parking facilities_ | _Represent existing and proposed parking arrangements._ | _Partly._ | _Municipal and self generated data._ | _Municipal records and visual interpretation._ | _Digitise parking areas and assign capacities._ |
 | _Proposed development_ | _Represent the proposed building and infrastructure._ | _Partly._ | _self-generated._ | _Final conceptual site layout._ | _Develop building and infrastructure models in Blender._ |
 | _Vegetation_ | _Represent existing and proposed landscaping._ | _Partly._ | _Reference data and licensed assets._ | _Reference imagery and Twinmotion._ | _Incorporate suitable vegetation assets._ |
+
 OpenStreetMap data will be used in accordance with the Open Database Licence (ODbL). Municipal datasets will be subject to availability and permission from the relevant authorities.
 Google Earth imagery will primarily serve as a visual reference, with publication and redistribution subject to applicable licensing conditions. Where high-resolution elevation data, LiDAR or UAV imagery are unavailable, open elevation datasets and simplified building representations will be used, with their limitations documented. The AI-assisted conceptual sketch will be treated as an illustrative development proposal rather than an authoritative or surveyed site plan.
-
-Add as many datasets as you need.
 
 ## 3. Process and Analysis
 
