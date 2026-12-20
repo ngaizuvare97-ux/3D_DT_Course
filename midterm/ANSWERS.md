@@ -45,7 +45,7 @@ The project is positioned at Stage 3 (3D static visualisation and design communi
 
 **What questions can your Digital Twin answer?**
 
-- _•	Can the identified vacant site accommodate the proposed municipal office building and associated infrastructure?
+- _Can the identified vacant site accommodate the proposed municipal office building and associated infrastructure?
 •	How can the proposed building be integrated into the existing municipal precinct?
 •	Can the proposed staff parking, visitor parking and garages be accommodated within the development site?
 •	How can vehicle accessibility and internal road circulation be maintained?
@@ -67,6 +67,7 @@ Add one row for each stakeholder.
 | _Municipal Administration_ | _Officials responsible for administrative functions._ | _Adequate office accommodation._ | _Representation of the proposed office building and its relationship with existing facilities._ | _Low – primarily administrative responsibilities_ | _High – municipal operational requirements_ |
 | _Property Management_ | _Officials responsible for municipal land and properties._ | _Efficient utilisation of municipal land._ | _Development boundaries, building footprint and accommodation capacity._ | _Medium – familiarity with property and cadastral information_ | _High – municipal administration_ |
 | _Fire and Emergency Services_ | _Officials responsible for emergency response._ | _Uninterrupted emergency vehicle circulation._ | _Visualisation of access routes and potential obstructions._ | _Medium – familiarity with operational maps_ | _High – emergency operations_ |
+
 **Summary of the user requirements: what are the expected outcomes and measurements?**
 
 _Note_: this is not related to the performance of the Digital Twin nor to the quality of your work. Think of what are the users expectations and what are the things they want to see in the Digital Twin.
