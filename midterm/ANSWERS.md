@@ -18,18 +18,7 @@
 | Who are the target audience and stakeholders? | _The primary target audience is the Swakopmund Municipality, particularly the Chief Executive Officer’s Office, Department of Engineering and Planning Services, and departments responsible for urban planning, infrastructure development, municipal administration, property management and Fire and Emergency services._ |
 | How are outcomes measured? | _Outcomes will be measured using indicators such as development site area (m²), building footprint (m²), building height (m), gross floor area (m²), number of parking bays, building setbacks (m), pedestrian walking distances (m), road connectivity, emergency access obstructions and shaded areas. Existing and proposed development scenarios will also be compared visually in Twinmotion.._ |
 
-### Example 2: _name of the Digital Twin_
 
-**Link for access:** _URL_
-
-| Question | Answer |
-| --- | --- |
-| What is the goal of the Digital Twin? | _Your answer here._ |
-| What questions can it answer? | _Your answer here._ |
-| What is positive? | _Your answer here._ |
-| What would you have done differently? | _Your answer here._ |
-| Who are the target audience and stakeholders? | _Your answer here._ |
-| How are outcomes measured? | _Your answer here._ |
 
 ## 1. Decision Making
 
