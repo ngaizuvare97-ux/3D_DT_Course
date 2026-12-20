@@ -7,7 +7,7 @@
 
 ### Digital Twin: Proposed Municipal Office Building – Swakopmund, Namibia_
 
-**Link for access:** _URL_
+**Link for access:** _file:///C:/Users/ngaiz/OneDrive/Documents/3D%20modelling%20exercies/MidtermPlan_Swakopmund%20Municipality_BuildingProposal_3DT.pdf_
 
 | Question | Answer |
 | --- | --- |
