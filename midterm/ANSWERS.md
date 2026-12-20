@@ -5,18 +5,18 @@
 
 ## Preparation: existing Digital Twins
 
-### Example 1: _name of the Digital Twin_
+### Digital Twin: Proposed Municipal Office Building – Swakopmund, Namibia_
 
 **Link for access:** _URL_
 
 | Question | Answer |
 | --- | --- |
-| What is the goal of the Digital Twin? | _Your answer here._ |
-| What questions can it answer? | _Your answer here._ |
-| What is positive? | _Your answer here._ |
-| What would you have done differently? | _Your answer here._ |
-| Who are the target audience and stakeholders? | _Your answer here._ |
-| How are outcomes measured? | _Your answer here._ |
+| What is the goal of the Digital Twin? | _To develop a planning oriented 3D digital twin that visualises and assesses the placement of a proposed two-storey municipal office building adjacent to the existing Swakopmund municipal offices. It aims to support preliminary planning and decision-making before physical construction._ |
+| What questions can it answer? | _Can the identified vacant site accommodate the proposed development? Is there sufficient space for parking and garages? How can vehicle accessibility and pedestrian connectivity be maintained? Can emergency access to the fire station remain uninterrupted? How compatible is the proposed building with the surrounding infrastructure?._ |
+| What is positive? | _The digital twin provides a realistic 3D representation of the existing and proposed environments, allowing stakeholders to compare development scenarios before construction. It supports visual assessment of building placement, accessibility, parking, landscaping and environmental conditions. It also uses a cost-effective, non-coding workflow and can be manually updated when new information becomes available._ |
+| What would you have done differently? | _I would incorporate high-resolution LiDAR or UAV data and verified municipal building measurements to improve spatial accuracy. I would also consider developing a web-based interactive platform to improve stakeholder accessibility and enable dynamic spatial queries, provided sufficient technical skills and resources were available._ |
+| Who are the target audience and stakeholders? | _The primary target audience is the Swakopmund Municipality, particularly the Chief Executive Officer’s Office, Department of Engineering and Planning Services, and departments responsible for urban planning, infrastructure development, municipal administration, property management and Fire and Emergency services._ |
+| How are outcomes measured? | _Outcomes will be measured using indicators such as development site area (m²), building footprint (m²), building height (m), gross floor area (m²), number of parking bays, building setbacks (m), pedestrian walking distances (m), road connectivity, emergency access obstructions and shaded areas. Existing and proposed development scenarios will also be compared visually in Twinmotion.._ |
 
 ### Example 2: _name of the Digital Twin_
 
